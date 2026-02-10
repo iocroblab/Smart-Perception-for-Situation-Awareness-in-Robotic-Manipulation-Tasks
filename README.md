@@ -7,6 +7,22 @@ Robotic Manipulation Tasks".
 
 The knowledge folder contains the knowledge base components for the perception module, including ontologies, SPARQL queries, SWRL rules, and non-perceptive knowledge for robotic manipulation tasks.
 
+## Citation
+
+```
+@ARTICLE{10500406,
+  author={Ruiz-Celada, Oriol and Dalmases, Albert and Zaplana, Isiah and Rosell, Jan},
+  journal={IEEE Access}, 
+  title={Smart Perception for Situation Awareness in Robotic Manipulation Tasks}, 
+  year={2024},
+  volume={12},
+  number={},
+  pages={53974-53985},
+  keywords={Robots;Ontologies;Robot sensing systems;Pose estimation;Cognition;Object detection;Manipulators;Perception;situation awareness;robotic manipulation;reasoning;ontologies},
+  doi={10.1109/ACCESS.2024.3389091}}
+
+```
+
 ## Folder Structure
 
 ```
