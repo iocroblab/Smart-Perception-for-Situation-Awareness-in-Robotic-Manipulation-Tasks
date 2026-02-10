@@ -1,0 +1,7 @@
+SELECT ?camera ?property ?object
+WHERE {
+    ?camera a onto:Camera ;
+      onto:perceives ?object .
+ 
+    BIND("perceives" AS ?property)
+}

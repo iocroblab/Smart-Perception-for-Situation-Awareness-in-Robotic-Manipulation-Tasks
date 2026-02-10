@@ -1,0 +1,782 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#"
+     xml:base="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrl2="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception">
+        <owl:imports rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/5/AuR_IEEE1872-2"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#differentFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#differentFrom">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Entity"/>
+        <rdfs:range rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Entity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#hasCameraPose -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#hasCameraPose">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isCameraPoseOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#CameraPose"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#hasColor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#hasColor">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isColorOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Color"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#hasPose -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#hasPose">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isPoseOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isAboveSymbolicRegion -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isAboveSymbolicRegion">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isAtSymbolicRegion -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isAtSymbolicRegion">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isSymbolicRegionOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isBehindOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isBehindOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isInFrontOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isBelowOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isBelowOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOnTopOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isBelowSymbolicRegion -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isBelowSymbolicRegion">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isCameraPoseOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isCameraPoseOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#CameraPose"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isCloseTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isCloseTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isColorOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isColorOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Color"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isFarFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isFarFrom">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isHigherThan -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isHigherThan">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isLowerThan"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isInFrontOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isInFrontOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isLeftOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isLeftOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isRightOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isLowerThan -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isLowerThan">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isNextTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isNextTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOccludedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOccludedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOccluding"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOccluding -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOccluding">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOnTopOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isOnTopOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isPerceivedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isPerceivedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#perceives"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isPoseOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isPoseOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isRightOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isRightOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isSymbolicRegionOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#isSymbolicRegionOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#perceives -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#perceives">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoDataProperties -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoDataProperties">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#ArucoObject"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoDataProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#ArucoObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoObjectClass -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoObjectClass">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoDataProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#ArucoObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoObjectID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoObjectID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoDataProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#ArucoObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoObjectName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoObjectName">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#arucoDataProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#ArucoObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraProperties -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraProperties">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraResolutionHeight -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraResolutionHeight">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraResolutionWidth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraResolutionWidth">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraType -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraType">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#cameraProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#detectionConfidence -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#detectionConfidence">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderDataProperties -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderDataProperties">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#EncoderObject"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderObjectClass -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderObjectClass">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderDataProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#EncoderObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderObjectID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderObjectID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderDataProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#EncoderObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderObjectIsOccluded -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderObjectIsOccluded">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#encoderDataProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#EncoderObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#nsecs -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#nsecs">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#timeStamp"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationW -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationW">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationX -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationX">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationY -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationY">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationZ -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#orientationZ">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#positionX -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#positionX">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#positionY -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#positionY">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#positionZ -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#positionZ">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#poseProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionName">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeXmax -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeXmax">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeXmin -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeXmin">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeYmax -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeYmax">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeYmin -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeYmin">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeZmax -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeZmax">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeZmin -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionRangeZmin">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#regionProperties"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#secs -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#secs">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#timeStamp"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#timeStamp -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#timeStamp">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalAttribute -->
+
+    <owl:Class rdf:about="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalAttribute"/>
+    
+
+
+    <!-- http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject -->
+
+    <owl:Class rdf:about="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    
+
+
+    <!-- http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#SpaceRegion -->
+
+    <owl:Class rdf:about="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#SpaceRegion"/>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#ArucoObject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#ArucoObject">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Camera">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#CameraPose -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#CameraPose">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#SpaceRegion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Color -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Color">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalAttribute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Device -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Device">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#EncoderObject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#EncoderObject">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#DetectedObject"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Pose">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#SpaceRegion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Sensor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Sensor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/albert/ontologies/2023/1/smart_perception#SymbolicRegion">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#SpaceRegion"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+

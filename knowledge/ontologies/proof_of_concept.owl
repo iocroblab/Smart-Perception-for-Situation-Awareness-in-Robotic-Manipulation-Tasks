@@ -1,0 +1,166 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept/"
+     xml:base="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:proof_of_concept="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#"
+     xmlns:untitled-ontology-5="http://www.semanticweb.org/alber/ontologies/2023/6/untitled-ontology-5#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#hasColor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#hasColor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Object"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Color"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#isPickableBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#isPickableBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Object"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Robot"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Color -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Color"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Object -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Object"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Robot -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Robot"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Blue -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Blue">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Color"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Red -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Red">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Color"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Yellow -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Yellow">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Color"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#object_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#object_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Object"/>
+        <proof_of_concept:hasColor rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Blue"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#object_2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#object_2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Object"/>
+        <proof_of_concept:hasColor rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Red"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#object_3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#object_3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Object"/>
+        <proof_of_concept:hasColor rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Yellow"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#yumi_robot -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#yumi_robot">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alber/ontologies/2023/1/proof_of_concept#Robot"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+

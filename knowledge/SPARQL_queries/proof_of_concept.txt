@@ -1,0 +1,10 @@
+SELECT ?object ?property ?robot
+WHERE {
+    ?object onto:isPickableBy ?robot.
+    
+    BIND("isPickableBy" AS ?property)
+}
+
+
+
+

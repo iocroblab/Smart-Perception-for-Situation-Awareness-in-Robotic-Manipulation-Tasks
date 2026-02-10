@@ -1,0 +1,4 @@
+DetectedObject(?o), hasPose(?o, ?p), positionX(?p, ?x), positionY(?p, ?y), positionZ(?p, ?z), SymbolicRegion(?r), regionRangeXmin(?r, ?xmin), regionRangeXmax(?r, ?xmax), regionRangeYmin(?r, ?ymin), regionRangeYmax(?r, ?ymax), regionRangeZmin(?r, ?zmin), regionRangeZmax(?r, ?zmax),lessThan(?xmin, ?x), lessThan(?x, ?xmax), lessThan(?ymin, ?y), lessThan(?y, ?ymax), lessThan(?zmin, ?z), lessThan(?z, ?zmax) -> isAtSymbolicRegion(?o, ?r)
+DetectedObject(?o), hasPose(?o, ?p), positionZ(?p, ?z), SymbolicRegion(?r), regionRangeZmax(?r, ?zmax), greaterThan(?z, ?zmax) -> isAboveSymbolicRegion(?o, ?r) 
+DetectedObject(?o), hasPose(?o, ?p), positionZ(?p, ?z), SymbolicRegion(?r), regionRangeZmin(?r, ?zmin), greaterThan(?zmin, ?z) -> isBelowSymbolicRegion(?o, ?r) 
+	

@@ -1,0 +1,12 @@
+SELECT ?object ?positionX ?positionY ?positionZ ?orientationX ?orientationY ?orientationZ ?orientationW
+WHERE {
+    ?object onto:hasPose ?pose .
+    ?pose onto:positionX ?positionX ;
+        onto:positionY ?positionY ;
+        onto:positionZ ?positionZ ;
+        onto:orientationX ?orientationX ;
+        onto:orientationY ?orientationY ;
+        onto:orientationZ ?orientationZ ;
+        onto:orientationW ?orientationW ;
+}
+GROUP BY ?object

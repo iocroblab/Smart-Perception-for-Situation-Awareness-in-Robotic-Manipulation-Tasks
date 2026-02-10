@@ -1,0 +1,198 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://w3id.org/hsu-aut/IEEE1872.2#"
+     xml:base="http://w3id.org/hsu-aut/IEEE1872.2"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/albert/ontologies/2023/5/AuR_IEEE1872-2">
+        <owl:imports rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl"/>
+        <rdfs:comment>An ontology for the IEEE Standard 1872.2 for Autonomous Robotics (AuR). See https://standards.ieee.org/ieee/1872.2/7094/ to purchase access to the standard.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://standards.ieee.org/ieee/1872.2/7094/"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#isPlayedBy -->
+
+    <owl:ObjectProperty rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#isPlayedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#associatedWith"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#Function"/>
+                    <rdf:Description rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#FunctionExecution"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#ManifestedBehavior"/>
+        <rdfs:label>is played by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#ArchitecturalBehavior -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#ArchitecturalBehavior">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Quality"/>
+        <rdfs:comment>Architectural behavior makes sense from internal viewpoint of the robot, that is how robots are built. These ontological notions represent knowledge about the architecture of the robot. They are justified by the architecture of a robot and, ideally, they contribute to explain the manifested/emergent behaviors. Note that if a robot is built with a reactive behavior but it breaks before using it, then there will never be any manifested behavior.</rdfs:comment>
+        <rdfs:label>Architectural behavior</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#EmergentBehavior -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#EmergentBehavior">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#InformationObject"/>
+        <rdfs:comment>The emergent behavior is the result of a choice of what to focus upon in the interaction at stake. The emergent behavior differs from a manifested behavior because the latter considers all the relationships manifested by the object. The emergent behavior differs from the engineering behavior because the latter fixes the set of state variables once for all, i.e., independently from the focused event.</rdfs:comment>
+        <rdfs:label>Emergent behavior</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#EngineeringBehavior -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#EngineeringBehavior">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#InformationObject"/>
+        <rdfs:comment>The engineering behavior provides an operational view of the manifested behavior as it requires to fix a set of state variables, and to focus on how they describe changes in the object’s qualities and relationships.</rdfs:comment>
+        <rdfs:label>Engineering behavior</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#Function -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#Function">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Role"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#isPlayedBy"/>
+                <owl:allValuesFrom rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#ManifestedBehavior"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>An object has a function in an event if its behavior causally contributes to the achievement of the function goal. A function needs a goal/task to be identified. Examples of functions are as follows: acquisition of information (via sensing behavior); physical modification of objects (via force exertion behavior through actuators); object classification (via reasoning behavior), etc.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#FunctionExecution -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#FunctionExecution">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Event"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#isPlayedBy"/>
+                <owl:allValuesFrom rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#ManifestedBehavior"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>An object executes a function in an event. In robotics, this function execution is often considered an action that the robot performs. A manifested behavior might involve several function executions.</rdfs:comment>
+        <rdfs:label>Function execution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#InformationInteraction -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#InformationInteraction">
+        <rdfs:subClassOf rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#Interaction"/>
+        <rdfs:label>Information interaction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#Interaction -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#Interaction">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Quality"/>
+        <rdfs:comment>Interaction refers to the way the relationships among objects change over time. This means that the interaction among two or more objects is a quality of the event in which they participate. The very happening of an event implies the existence of an interaction among the participants. The relationships among the objects can be of different types: relative movement, exertion of physical force, exchange of information etc. but not negative. For instance, “the robot is not seeing (or cannot see) the mug” is not expressing a relationship relevant for an interaction. An interaction does not require goals, purposes, or intentions.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#ManifestedBehavior -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#ManifestedBehavior">
+        <rdfs:subClassOf rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#Interaction"/>
+        <rdfs:comment>The manifested behavior depends on the object’s environment and is a restriction of the interaction in which the object participates. A manifested behavior is object-centered and does not depend on an observer.</rdfs:comment>
+        <rdfs:label>Manifested behavior</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#Object-centeredEnvironment -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#Object-centeredEnvironment">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+        <rdfs:comment>The environment in the sense of the AuR ontology standard is centered in a given object. Despite the world is the same, each object has its own environment model where it can execute actions. Several object-oriented environment models can be linked/registered to facilitate interactions between objects, e.g., robots.</rdfs:comment>
+        <rdfs:label>Object-centered environment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#Object-centeredEnvironmentDescription -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#Object-centeredEnvironmentDescription">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#InformationObject"/>
+        <rdfs:comment>The environment description of an industrial robotic arm is what is known about the environment. Two robots may have the same (or almost the same) environment but use different environment descriptions, as the description of the environment may depend on the robots’ capabilities (e.g., perception, reasoning, acting) and the robot’s knowledge base.</rdfs:comment>
+        <rdfs:label>Object-centered environment description</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#Object-centeredExternalEnvironmentDescription -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#Object-centeredExternalEnvironmentDescription">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#InformationObject"/>
+        <rdfs:comment>The environment description of an industrial robotic arm is what is known about the environment. Two robots may have the same (or almost the same) environment but use different environment descriptions, as the description of the environment may depend on the robots’ capabilities (e.g., perception, reasoning, acting) and the robot’s knowledge base.</rdfs:comment>
+        <rdfs:label>Object-centered external environment description</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#PhysicalInteraction -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#PhysicalInteraction">
+        <rdfs:subClassOf rdf:resource="http://w3id.org/hsu-aut/IEEE1872.2#Interaction"/>
+        <rdfs:label>Physical interaction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/hsu-aut/IEEE1872.2#RuleBehavior -->
+
+    <owl:Class rdf:about="http://w3id.org/hsu-aut/IEEE1872.2#RuleBehavior">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
+        <rdfs:comment>A rule behavior describes the set of rules e.g., the decision taking to switch between different architectural behaviors, from reactive to deliberative to cognitive.</rdfs:comment>
+        <rdfs:label>Rule behavior</rdfs:label>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+

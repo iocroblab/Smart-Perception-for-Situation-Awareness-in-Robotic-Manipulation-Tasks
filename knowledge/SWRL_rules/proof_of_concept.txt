@@ -1,0 +1,1 @@
+Object(?obj), Robot(?robot), hasColor(?obj, Red) -> isPickableBy(?obj, ?robot)

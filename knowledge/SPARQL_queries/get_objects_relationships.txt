@@ -1,0 +1,31 @@
+SELECT ?object1 ?relationship ?object2
+WHERE {
+    {
+        ?object1 onto:isBehindOf ?object2 .
+        BIND("isBehindOf" AS ?relationship)
+    } UNION {
+        ?object1 onto:isBelowOf ?object2 .
+        BIND("isBelowOf" AS ?relationship)
+    } UNION {
+        ?object1 onto:isCloseTo ?object2 .
+        BIND("isCloseTo" AS ?relationship)
+    } UNION {
+        ?object1 onto:isFarFrom ?object2 .
+        BIND("isFarFrom" AS ?relationship)
+    } UNION {
+        ?object1 onto:isHigherThan ?object2 .
+        BIND("isHigherThan" AS ?relationship)
+    } UNION {
+        ?object1 onto:isInFrontOf ?object2 .
+        BIND("isInFrontOf" AS ?relationship)
+    } UNION {
+        ?object1 onto:isLeftOf ?object2 .
+        BIND("isLeftOf" AS ?relationship)
+    } UNION {
+        ?object1 onto:isLowerThan ?object2 .
+        BIND("isLowerThan" AS ?relationship)
+    } UNION {
+        ?object1 onto:isNextTo ?object2 .
+        BIND("isNextTo" AS ?relationship)
+    }
+}

@@ -1,0 +1,23 @@
+- regionName: "table1"
+  regionRange:
+    X: [1.52, 3.52]
+    Y: [-2.73, -0.73]
+    Z: [0.78, 1.53]
+
+- regionName: "table2"
+  regionRange:
+    X: [1.03, 3.03]
+    Y: [-0.47, 1.53]
+    Z: [0.765, 1.73]
+
+- regionName: "table1_R"
+  regionRange:
+    X: [1.52, 3.52]
+    Y: [-2.73, -1.73]
+    Z: [0.78, 1.53]
+
+- regionName: "table1_L"
+  regionRange:
+    X: [1.52, 3.52]
+    Y: [-1.73, -0.73]
+    Z: [0.78, 1.53]

@@ -1,0 +1,7 @@
+SELECT ?object ?property ?regionName
+WHERE {
+    ?object onto:isAtSymbolicRegion ?region .
+    ?region onto:regionName ?regionName .
+
+    BIND("isAtSymbolicRegion" AS ?property)
+}
